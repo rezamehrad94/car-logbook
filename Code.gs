@@ -1,6 +1,6 @@
 // دفترچه سرویس ماشین — همگام‌سازی با Google Sheets (Google Apps Script)
 // ۱) یک Google Sheet بساز ← Extensions ← Apps Script ← این کد را جایگزین کن
-// ۲) مقدار SECRET را به یک رمز دلخواه تغییر بده (همان را در اپ وارد می‌کنی)
+// ۲) مقدار SECRET را به یک رمز دلخواه تغییر بده (rezamehradm94)
 // ۳) Deploy ← New deployment ← Web app ← Execute as: Me ← Who has access: Anyone ← Deploy
 
 const SECRET = "CHANGE_ME"; // یک رمز تازه بگذار
