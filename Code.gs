@@ -3,7 +3,7 @@
 // ۲) مقدار SECRET را به یک رمز دلخواه تغییر بده (همان را در اپ وارد می‌کنی)
 // ۳) Deploy ← New deployment ← Web app ← Execute as: Me ← Who has access: Anyone ← Deploy
 
-const SECRET = "CHANGE_ME"; // یک رمز تازه بگذار
+const SECRET = "rezamehradm94"; // یک رمز تازه بگذار
 const CHUNK = 40000; // هر سلول گوگل‌شیت حداکثر ۵۰٬۰۰۰ کاراکتر
 
 function json_(o) {
